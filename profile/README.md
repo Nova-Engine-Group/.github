@@ -6,7 +6,7 @@
 
 Nova Engine Group or just Nova Engine is a game engine being created by CommandJohn and SolarMaster
 
-Using C++ 17 and BGFX to create are own Game engine
+Using C++ 17 and [BGFX](https://github.com/bkaradzic/bgfx) to create are own Game engine
 
 Are engine will be able to support both
 2D games and 3D games
