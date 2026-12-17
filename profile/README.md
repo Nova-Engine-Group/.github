@@ -14,3 +14,15 @@ You will be able to write code in are engine with either C++, LUA or VL
 VL is are own visual scripting language which is basically Lua Visually
 Similar to blueprints in unreal engine with VL you will have the same amount of power as regular coding in LUA and C++
 So no one is left out and each person has the same amount of power when creating there game
+
+
+
+
+## Why was Nova Engine made?
+
+After UE5.7 was released, it broke a lot of the engine causing major issues with updating are projects
+And since then, Epic games have been pushing their engine toward a more AI focused engine and are also removing Blueprints in UE6 with there Visual Verse
+From this we have decided it was finally time to jump ship and move to our own island to make our own engine the Nova Engine
+
+The name Nova Engine comes from CommandJohn's own personal game studio 
+[Nova Glow Studios](https://www.youtube.com/@NovaGlowStudios)
