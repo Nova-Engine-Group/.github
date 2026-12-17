@@ -1,4 +1,6 @@
-<img width="256" height="256" alt="Nova Star Engine" src="https://github.com/user-attachments/assets/624d6f93-622c-4149-8b8a-10e1f51e3aac" />
+<p align="center"> 
+  <img width="256" height="256" alt="Nova Star Engine" src="https://github.com/user-attachments/assets/624d6f93-622c-4149-8b8a-10e1f51e3aac" />
+</p>
 
 # This is still heavily WIP description
 
