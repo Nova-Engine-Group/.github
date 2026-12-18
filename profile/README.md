@@ -28,3 +28,8 @@ From this we have decided it was finally time to jump ship and move to our own i
 
 The name Nova Engine comes from CommandJohn's own personal game studio 
 [Nova Glow Studios](https://www.youtube.com/@NovaGlowStudios)
+
+
+## How much progress is done on the engine so far?
+
+Currently 0% as we just switched to BGFX meaning all the code we have written is now junk and not compatible BUT on the plus side it wasn't much as this was luckily a super early decision
