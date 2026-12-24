@@ -2,34 +2,53 @@
   <img width="256" height="256" alt="Nova Star Engine" src="https://github.com/user-attachments/assets/624d6f93-622c-4149-8b8a-10e1f51e3aac" />
 </p>
 
-# This is still heavily WIP description
+# Nova Engine
 
-Nova Engine Group or just Nova Engine is a game engine being created by CommandJohn and SolarMaster
+Nova Engine is an independent game engine project originating from Nova Glow Studios, the personal game studio of CommandJohn.
+The engine is being developed with the goal of providing a flexible and powerful platform for creating games.
 
-Using C++ 17 and [BGFX](https://github.com/bkaradzic/bgfx) to create are own Game engine
+## About the engine
 
-Are engine will be able to support both
-2D games and 3D games
-As well as Voxel support similar to the game [Teardown](https://store.steampowered.com/app/1167630/Teardown/) (NOT LIKE MINECRAFT) with being able to create voxel games and also destruction like teardown and other simulations in the far future
+Nova Engine is being developed using C++17 and [BGFX](https://github.com/bkaradzic/bgfx) with the intention of supporting a wide range of graphics backends, including Vulkan, DirectX, Metal and OpenGL.
 
-You will be able to write code in are engine with either C++, LUA or VL
-VL is are own visual scripting language which is basically Lua Visually
-Similar to blueprints in unreal engine with VL you will have the same amount of power as regular coding in LUA and C++
-So no one is left out and each person has the same amount of power when creating there game
+### Our goal is to support
 
+- 2D Game Development
+- 3D Game Development
+- Voxel Technology - Providing voxel-based environments, destruction systems and simulations inspired by games such as [Teardown](https://store.steampowered.com/app/1167630/Teardown/) (not Minecraft-style block building).
 
+### Programming Languages
+Nova Engine aims to support multiple ways of developing games. 
+This allows developers to choose the workflow that suits them best.
 
+#### Our planned language support includes
+- C++
+- Lua
+- VL (Visual Lua) – Our own visual scripting language, inspired by Unreal Engine's Blueprints.
+
+One of our goals is to ensure that visual scripting isn't treated as an inferior alternative to traditional programming. We want VL and Lua to have access to the same underlying engine functionality, allowing developers to create complex games regardless of which workflow they prefer, so no one gets left out.
 
 ## Why was Nova Engine made?
 
-After UE5.7 was released, it broke a lot of the engine causing major issues with updating are projects
-And since then, Epic games have been pushing their engine toward a more AI focused engine and are also removing Blueprints in UE6 with there Visual Verse
-From this we have decided it was finally time to jump ship and move to our own island to make our own engine the Nova Engine
+Nova Engine originated from frustrations with the direction and development experience of existing game engines, particularly Unreal Engine.
 
-The name Nova Engine comes from CommandJohn's own personal game studio 
+We wanted to create our own engine where we could establish our own technical direction, build the features we wanted and have greater control over the development experience.
+
+Rather than relying entirely on another company's decisions, we wanted the freedom to develop an engine around our own ideas and goals.
+
+## Current Development Status
+
+Nova Engine is currently in early development.
+
+We have transitioned to BGFX as our rendering abstraction layer and established the initial C++ project foundation.
+
+The engine is still in its foundational stages, and many planned systems have yet to be implemented.
+
+Our current priority is establishing a stable foundation that we can build upon as development continues.
+
+
+## Origin of the Name
+The name Nova Engine originates from Nova Glow Studios, the personal game studio established by CommandJohn.
+
+Nova Engine takes its name from Nova Glow Studios and represents the broader vision of developing our own technology and tools for game development
 [Nova Glow Studios](https://www.youtube.com/@NovaGlowStudios)
-
-
-## How much progress is done on the engine so far?
-
-Currently 0% as we just switched to BGFX meaning all the code we have written is now junk and not compatible BUT on the plus side it wasn't much as this was luckily a super early decision
