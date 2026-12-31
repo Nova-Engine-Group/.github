@@ -9,7 +9,7 @@ The engine is being developed with the goal of providing a flexible and powerful
 
 ## About the engine
 
-Nova Engine is being developed using C++17 and [BGFX](https://github.com/bkaradzic/bgfx) with the intention of supporting a wide range of graphics backends, including Vulkan, DirectX, Metal and OpenGL.
+Nova Engine is being developed using C++ 20 and [BGFX](https://github.com/bkaradzic/bgfx) with the intention of supporting a wide range of graphics backends, including Vulkan, DirectX, Metal and OpenGL.
 
 ### Our goal is to support
 
